@@ -1,0 +1,175 @@
+.my-task-container {
+
+    min-height: 100vh;
+
+    background: #fafafa;
+
+    padding: 40px;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-title {
+
+    text-align: center;
+
+    color: #262626;
+
+    margin-bottom: 35px;
+
+    font-size: 34px;
+
+    font-weight: bold;
+}
+
+.task-card {
+
+    background: white;
+
+    border: 1px solid #dbdbdb;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.task-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.task-card h2 {
+
+    color: #0095f6;
+
+    margin-bottom: 15px;
+}
+
+.task-card p {
+
+    color: #444;
+
+    margin: 8px 0;
+
+    font-size: 15px;
+}
+
+.task-card strong {
+
+    color: #262626;
+}
+
+.task-card input {
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-top: 10px;
+
+    border: 1px solid #dbdbdb;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 15px;
+
+    box-sizing: border-box;
+
+    transition: 0.3s;
+}
+
+.task-card input:focus {
+
+    border-color: #0095f6;
+
+    box-shadow: 0 0 6px rgba(0,149,246,0.25);
+}
+
+.task-card select {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #dbdbdb;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 15px;
+
+    box-sizing: border-box;
+
+    transition: 0.3s;
+}
+
+.task-card select:focus {
+
+    border-color: #0095f6;
+
+    box-shadow: 0 0 6px rgba(0,149,246,0.25);
+}
+
+.update-button {
+
+    width: 100%;
+
+    padding: 13px;
+
+    margin-top: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #0095f6;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.update-button:hover {
+
+    background: #1877f2;
+}
+
+.update-button:active {
+
+    transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+
+    .my-task-container {
+
+        padding: 20px;
+    }
+
+    .task-card {
+
+        padding: 18px;
+    }
+
+    .page-title {
+
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,23 @@
+.all-timesheets-container {
+    padding: 30px;
+}
+
+.all-timesheets-container h1 {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #2563eb;
+    color: white;
+}

@@ -1,0 +1,60 @@
+.timesheet-container {
+
+    width: 450px;
+    margin: 50px auto;
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px #ccc;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.timesheet-container h1 {
+
+    text-align: center;
+}
+
+.timesheet-container input,
+.timesheet-container textarea {
+
+     width: 100%;
+
+    padding: 12px;
+
+    margin-top: 12px;
+
+    border: 1px solid #dbdbdb;
+
+    border-radius: 8px;
+
+    box-sizing: border-box;
+
+    font-size: 14px;
+}
+
+.timesheet-container button {
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-top: 20px;
+
+    background-color: #0095f6;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}

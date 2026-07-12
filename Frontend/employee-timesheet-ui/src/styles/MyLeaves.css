@@ -1,0 +1,58 @@
+.my-leaves-container {
+    width: 95%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.my-leaves-container h1 {
+    color: #2563eb;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    padding: 10px;
+    width: 220px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    margin-right: 10px;
+}
+
+.search-box button {
+    padding: 10px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #1d4ed8;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+table th {
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #dddddd;
+}
+
+table tr:hover {
+    background: #f5f5f5;
+}

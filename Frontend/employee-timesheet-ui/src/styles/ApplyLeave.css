@@ -1,0 +1,48 @@
+.leave-container {
+    width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.leave-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2563eb;
+}
+
+.leave-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.leave-container input,
+.leave-container select,
+.leave-container textarea {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.leave-container textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.leave-container button {
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.leave-container button:hover {
+    background-color: #1d4ed8;
+}

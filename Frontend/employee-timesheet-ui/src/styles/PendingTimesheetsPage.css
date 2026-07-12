@@ -1,0 +1,56 @@
+.pending-timesheets-container {
+    width: 95%;
+    margin: 30px auto;
+    font-family: Arial, sans-serif;
+}
+
+.pending-timesheets-container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1e3a8a;
+}
+
+.pending-timesheets-container table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.pending-timesheets-container th {
+    background: #2563eb;
+    color: white;
+    padding: 14px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.pending-timesheets-container td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+.pending-timesheets-container tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.pending-timesheets-container tr:hover {
+    background: #eef4ff;
+    transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+
+    .pending-timesheets-container {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .pending-timesheets-container table {
+        min-width: 900px;
+    }
+}

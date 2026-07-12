@@ -1,0 +1,36 @@
+.all-leaves-container {
+    width: 95%;
+    margin: 30px auto;
+}
+
+.all-leaves-container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2563eb;
+}
+
+.all-leaves-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.all-leaves-table th,
+.all-leaves-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.all-leaves-table th {
+    background-color: #2563eb;
+    color: white;
+}
+
+.all-leaves-table tr:nth-child(even) {
+    background-color: #f4f4f4;
+}
+
+.all-leaves-table tr:hover {
+    background-color: #e8f0ff;
+}
